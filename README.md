@@ -53,7 +53,7 @@ The **Professional Services Automation (PSA) & Project Accounting** market is es
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | License | Language | Description |
+| Project | GitHub_Stars | License | Language | Description |
 |---------|-------|---------|----------|-------------|
 | **[Kimai](https://github.com/kimai/kimai)** | [![GitHub Repo stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | AGPL-3.0 | PHP | Most established open-source billable-hours platform. Tracks time per customer/project/activity; user/customer/project-specific rates; money & time budgets; generates invoices. **Limitation**: No project P&L, WIP, revenue recognition, or portfolio reporting. |
 | **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** | [![GitHub Repo stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) | AGPL-3.0 | TypeScript | Open-source business platform embedding time tracking, PM, invoicing, HR. Multi-tenant, activity monitoring, timesheets. **Limitation**: Not a dedicated project accounting engine—no EAC, WIP, or rev rec. |
@@ -66,7 +66,7 @@ The **Professional Services Automation (PSA) & Project Accounting** market is es
 | **[12Bucks](https://pypi.org/project/django-finance-12bucks/)** | [![GitHub Repo stars](https://img.shields.io/github/stars/12bucks/12bucks?style=social&color=white)](https://github.com/12bucks/12bucks/stargazers) | MIT | Python/Django | Finance & accounting for freelancers: income, expenses, mileage, clients, invoices, PDF export. **Limitation**: Personal/small-biz finance, not multi-project job costing. |
 | **[TimeTracker](https://github.com/TimeTrackerApp/TimeTracker)** | [![GitHub Repo stars](https://img.shields.io/github/stars/TimeTrackerApp/TimeTracker?style=social&color=white)](https://github.com/TimeTrackerApp/TimeTracker/stargazers) | GPL-3.0 | PHP | Simple self-hosted time tracking with projects, tasks, reports. |
 
-> **Sorted by GitHub stars (descending).** Star badges link to each repo's stargazers page. ⚠️ **Critical gap**: No production-grade open-source project accounting platform exists with EAC forecasting, WIP tracking, revenue recognition, multi-level rate cards, or portfolio profitability comparable to BigTime/Kantata/Deltek.
+> **Sorted by GitHub_Stars (descending).** Stars_Badges link to each repo's stargazers page. ⚠️ **Critical gap**: No production-grade open-source project accounting platform exists with EAC forecasting, WIP tracking, revenue recognition, multi-level rate cards, or portfolio profitability comparable to BigTime/Kantata/Deltek.
 
 ### Additional Frameworks for Custom Builds
 - **Frappe Framework** — Build custom project accounting on ERPNext's foundation
